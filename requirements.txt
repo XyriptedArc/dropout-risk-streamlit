@@ -1,0 +1,14 @@
+streamlit>=1.36.0
+llama-index>=0.11.0
+llama-index-llms-openai-like
+llama-index-embeddings-huggingface
+llama-index-vector-stores-faiss
+faiss-cpu
+xgboost
+scikit-learn
+shap
+matplotlib
+pandas
+numpy
+requests
+nest_asyncio
